@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "0.5.0-alpha.20",
+  "version": "0.5.0-alpha.21",
   "devOpen": false,
-  "setup": "https://github.com/BreaklineStudios/Breakline-Client-Releases/releases/download/breakline-client-0.5.0-alpha.20/Breakline-Client-Setup.exe",
-  "sha256": "98bcb99e14dbd800b3673a35f5cfbcb533b50b2cddd5fad2ff398808b890bec2",
+  "setup": "https://github.com/BreaklineStudios/Breakline-Client-Releases/releases/download/breakline-client-0.5.0-alpha.21/Breakline-Client-Setup.exe",
+  "sha256": "712155bda0c1615220dd1c2bc17c3851766c16ad14de28f70a53e15c735e3e41",
   "notes": [
     "Breakline Client updates itself automatically.",
-    "alpha.20: downloads recover on their own when a connection stalls, and PLAY waits while a game update is rolling out."
+    "alpha.21: old game versions are cleaned up automatically, freeing disk space."
   ]
 }
