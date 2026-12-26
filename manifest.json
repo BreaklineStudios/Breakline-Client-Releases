@@ -677,5 +677,11 @@
       "sha256": "46d2552552ac95c436389a2c9f1aba6fda37ab998acf9b9ee026f3262dd70c53",
       "url": "https://github.com/BreaklineStudios/Breakline-Client-Releases/releases/download/unreal-dev-20261223.158/game-111-start_protected_game.exe?download=1"
     }
-  ]
+  ],
+  "product": "bunkered",
+  "sequence": 1798246520,
+  "signature": {
+    "keyId": "main",
+    "value": "DoPxl4gQ6Jt+crQcL+RfHffKmrHch1OGn8Kpv1SB1jKEbz+9Kr3iBy1NBu1rAe2lcgFshZ3ujv/OtnubSyT0Bg=="
+  }
 }
