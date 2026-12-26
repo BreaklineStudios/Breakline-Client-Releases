@@ -1,22 +1,15 @@
 {
   "schema": 1,
-  "version": "0.5.0-alpha.23",
+  "version": "0.5.0-alpha.24",
   "devOpen": false,
-  "setup": "https://github.com/BreaklineStudios/Breakline-Client-Releases/releases/download/breakline-client-0.5.0-alpha.23/Breakline-Client-Setup.exe",
-  "sha256": "f7379dbb3954550c905c50da9748364bd033c0d110d050ea93cd8e6da54ac67a",
+  "setup": "https://github.com/BreaklineStudios/Breakline-Client-Releases/releases/download/breakline-client-0.5.0-alpha.24/Breakline-Client-Setup.exe",
+  "sha256": "2bdf7fdc98169cd1dfd429b1d72284b51fece6f1ee2f4c4001589a32c7766ee0",
   "notes": [
-    "New look, faster and lighter.",
-    "Game updates now download only what changed.",
-    "The launcher closes itself once the game has started. You can turn this off in Settings."
+    "New, modern installer and uninstaller.",
+    "This update is a one-time full download (about 120 MB). Later launcher updates are small again."
   ],
-  "app": {
-    "url": "https://github.com/BreaklineStudios/Breakline-Client-Releases/releases/download/breakline-client-0.5.0-alpha.23/Breakline-Client-0.5.0-alpha.23.blapp",
-    "electron": "41.0.2",
-    "size": 897207,
-    "sha256": "2f8e0998173f5987c5901e4aa7e1e5e67530b9c7bc81271bc74f860a2ae9e1f8"
-  },
   "signature": {
     "keyId": "main",
-    "value": "2hVUGoSq37cuallaCbXca/Y7Kx2dSDBifzwH/nDqSP7zUpE6jqU7cCLnT8GUuaOVyzAIV1SIBQCdQEXdxmW4Dw=="
+    "value": "Ekup5/KHDZfd/y9ymqjdWtX954ZV0nOQoHgISYqo90+qCK+UornuSvHdu2gn5vJmQ0NH0x2Urlp0E0GyCF/yCA=="
   }
 }
